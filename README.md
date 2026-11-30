@@ -32,3 +32,5 @@ The core experience is the **Saathi Story-Weaver**. Instead of a chat box, users
 🛡 **Safety & Ethics**
 
 ManoMitra is built as a **distraction and engagement tool**, not a replacement for clinical therapy. The AI is hard-coded to prioritize safety and redirect users to certified helplines during critical moments.
+
+live at : https://mano-mitra-v2.vercel.app/
